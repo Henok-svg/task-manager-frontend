@@ -1,10 +1,10 @@
 import axios from 'axios';
 
 // For development (localhost)
-const API_URL = 'http://localhost:5000/api/tasks';
+//const API_URL = 'http://localhost:5000/api/tasks';
 
 // For production (we'll update this later)
-// const API_URL = 'https://your-backend.onrender.com/api/tasks';
+const API_URL = 'https://task-manager-backend-hcdg.onrender.com';
 
 const api = axios.create({
     baseURL: API_URL,
